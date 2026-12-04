@@ -1,2 +1,9 @@
 data.txt
 src/scenes/login.js
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
