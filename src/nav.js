@@ -5,6 +5,7 @@ import { settings, setSetting, onSettingsChange } from "./settings.js";
 export const LINKS_ME = [
   { label: "neo-polita", url: "https://discord.gg/2KVRMDHCnN", icon: "🌐" },
   { label: "hazel/run", url: "https://discord.gg/kH8N2wUmMC", icon: "🌐" },
+    { label: "discord", url: "https://discord.gg/vHZKTmJdpf", icon: "🌐" },
   { label: "github", url: "https://github.com/vanillyn", icon: "🌐" },
   { label: "twitch", url: "https://twitch.tv/vanillynBot", icon: "🌐" },
 ];
